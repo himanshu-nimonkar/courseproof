@@ -1,0 +1,56 @@
+{
+  "name": "courseproof",
+  "version": "0.1.0",
+  "description": "Accessibility checker for e-learning packages (SCORM, AICC, cmi5): plays the course like a learner, checks WCAG 2.2, applies safe fixes and proves them with a rescan.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "courseproof": "bin/courseproof.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo:build": "node examples/build-demo.js",
+    "demo:score": "node examples/score-demo.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "dependencies": {
+    "axe-core": "^4.13.0",
+    "fast-xml-parser": "^5.12.1",
+    "fflate": "^0.8.4",
+    "playwright": "~1.63.0"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "author": "Himanshu Nimonkar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/himanshu-nimonkar/courseproof.git"
+  },
+  "homepage": "https://github.com/himanshu-nimonkar/courseproof#readme",
+  "bugs": {
+    "url": "https://github.com/himanshu-nimonkar/courseproof/issues"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "scorm",
+    "aicc",
+    "elearning",
+    "lms",
+    "section-508",
+    "ada",
+    "axe-core",
+    "playwright"
+  ]
+}
