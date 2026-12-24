@@ -1,0 +1,9 @@
+node_modules/
+# generated output: never commit
+courseproof-report/
+.courseproof/
+examples/out/
+*.zip
+*.log
+.env
+.DS_Store
